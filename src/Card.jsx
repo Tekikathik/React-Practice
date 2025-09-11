@@ -6,6 +6,7 @@ const Card=(ele)=>{
   return (
     <>
     <div className='w-svw h-svh'>
+      <h2>fhdjkfhkj</h2>
       <div className="flex w-fit">
         <div className="w-[300px] bg-black h-[400px]">
             <div className="w-100% h-[250px]">
