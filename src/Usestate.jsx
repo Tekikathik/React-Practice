@@ -6,7 +6,7 @@ const [count,setcount]=useState(0)
   return (
     <div>
         <button onClick={change}></button>
-        
+        <h1>hello</h1>
       
     </div>
   )
