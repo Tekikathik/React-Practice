@@ -8,38 +8,13 @@ import Form from './Form';
 import Card from './card';
 import image from './assets/react.svg'
 import Usestate from './Usestate';
+import Dashboard from './components/Dashboard'
+
 
 export default function App() {
-  const myCards=[
-      {
-        "image":image,
-        "price":200,
-        "Brand":"reactbrand"
-      },
-      {
-        "image":image,
-        "price":300,
-        "Brand":"viteBrand"
-      },
-      {
-        "image":image,
-        "price":2000,
-        "Brand":"peter-England"
-      },
-      {
-        "image":image,
-        "price":1800,
-        "Brand":"rare-rabbit"
-      },
-      {
-        "image":image,
-        "price":20000,
-        "Brand":"allen-solly"
-      }
-  ]
   // return
   return(
-    <Usestate/>
+    <Dashboard/>
   );
 
 }
